@@ -188,17 +188,17 @@ importers:
         specifier: workspace:*
         version: link:packages/vitest-config
       '@lerna-lite/cli':
-        specifier: 5.8.0
-        version: 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@7.2.0)
+        specifier: 5.9.0
+        version: 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@7.2.0)
       '@lerna-lite/list':
-        specifier: 5.8.0
-        version: 5.8.0(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@7.2.0)
+        specifier: 5.9.0
+        version: 5.9.0(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@7.2.0)
       '@lerna-lite/publish':
-        specifier: 5.8.0
-        version: 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)
+        specifier: 5.9.0
+        version: 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)
       '@lerna-lite/version':
-        specifier: 5.8.0
-        version: 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)
+        specifier: 5.9.0
+        version: 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)
       '@types/node':
         specifier: 26.6.6
         version: 26.6.6
@@ -291,17 +291,17 @@ importers:
         specifier: 21.2.2
         version: 21.2.2
       '@lerna-lite/cli':
-        specifier: 5.8.0
-        version: 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@5.5.0)
+        specifier: 5.9.0
+        version: 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@5.5.0)
       '@lerna-lite/list':
-        specifier: 5.8.0
-        version: 5.8.0(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@5.5.0)
+        specifier: 5.9.0
+        version: 5.9.0(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@5.5.0)
       '@lerna-lite/publish':
-        specifier: 5.8.0
-        version: 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)
+        specifier: 5.9.0
+        version: 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)
       '@lerna-lite/version':
-        specifier: 5.8.0
-        version: 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)
+        specifier: 5.9.0
+        version: 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)
       commitizen:
         specifier: 4.3.2
         version: 4.3.2(@types/node@26.6.6)(typescript@6.0.3)
@@ -764,8 +764,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@lerna-lite/cli@5.8.0':
-    resolution: {integrity: sha512-u/ylr+N/ok2tQ84HQc2xw2/5h3LimQYXWxz8uEOD1OsZhW237Nxi63oYd0fbcmf0msx/QWKSUOH5sO3Ld1pOgA==}
+  '@lerna-lite/cli@5.9.0':
+    resolution: {integrity: sha512-g26+4Ey62AhmzcAre3NjiAUpwmsgtxjxNpTDMv6mPgvwulws2NsLJ1YwF01PTxBCuK2j+VIwxZUqZhk30MjZNw==}
     engines: {node: ^22.17.0 || >=24.0.0}
     hasBin: true
     peerDependencies:
@@ -789,32 +789,32 @@ packages:
       '@lerna-lite/watch':
         optional: true
 
-  '@lerna-lite/core@5.8.0':
-    resolution: {integrity: sha512-RKvEUFSCa2iHXVrC1exXl9DVa9Gu6k44PrtZ9JUt5MCbdG0+rBtERCilADM9hFcB5DJVqD/vsY5mm8T5c3hcuw==}
+  '@lerna-lite/core@5.9.0':
+    resolution: {integrity: sha512-mCIN1w9mmLKEwKWnRyrUWonbKqytHQIfR3fSDwFVgvRIVwmHhpfWGT2s6DmGHbpXGbovaPJEDlAcjmRQk3LHWA==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
-  '@lerna-lite/init@5.8.0':
-    resolution: {integrity: sha512-k5qYcSh1drpS3Vjrxo0LK9Wmu19PRzq2NF/YrJa7rbJo7GpABzXx4zG5x4YkhuVsNbghbiJooEe0F3LD/XkabQ==}
+  '@lerna-lite/init@5.9.0':
+    resolution: {integrity: sha512-El7kfavEff8GuQtlhDMvzIXHajEACHq+oahBwxVZbpNuJ9MZ/exW2mNYO/d0M3o8oJS4PsigdpbuMHtfaoyHpQ==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
-  '@lerna-lite/list@5.8.0':
-    resolution: {integrity: sha512-u45HDc8JlFD7BfW8G9SlXQKowYBwdF3rzAQRAYS4WphtGCPCDNqJNR1Dox01TqxORD9h6xghdbhybuX5exaqlw==}
+  '@lerna-lite/list@5.9.0':
+    resolution: {integrity: sha512-MbnGrsTmtYL/vmk/FHv9GEaOTxKf1eIETfRhQIDRGArkL0IlEhGIFBpbpDnVkq1aD8uR5eok4B/alX+aOMeSLA==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
-  '@lerna-lite/listable@5.8.0':
-    resolution: {integrity: sha512-+Y0Iozzoe1ysG7BlJh2ucqPvV3qaUvKA7DjLW8th7TbY9bVgx/rzMc2zRz5DCg534neuIM7tjjy0IpSidppccA==}
+  '@lerna-lite/listable@5.9.0':
+    resolution: {integrity: sha512-4A1WTmo/Vt3e+xTjCWiGhf8qQJFSSWP1SDUQdzT96/YAAqTWo6YPiDoPXp2OMxS3aF0tzDfrFWBBWeDoYFYwRQ==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
   '@lerna-lite/npmlog@5.4.1':
     resolution: {integrity: sha512-APylzmp9eDWsM5ZLnTUwV6uwTshtWAbKIF4sA0/SgBsdbgfJUVoz5VTviBnyODCKRzpjcR1MAlRTcjUmKXSbKA==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
-  '@lerna-lite/publish@5.8.0':
-    resolution: {integrity: sha512-tNC9Y5tIbdzkMXPawPJCkhlDf0X+aBkU4AB1O5q6L4GXxZ/cflWY+w0e8Mb3RgMLXVI0AkehMrvpk2sQ7cIUjg==}
+  '@lerna-lite/publish@5.9.0':
+    resolution: {integrity: sha512-HXBlWlff9C3lMwe1DhLgoL+AzOTQS9DLUrQ6iid7bP61IHuDvgtf3SXv1AK7V0waZnHDAzHZeLfELySEVdkdQw==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
-  '@lerna-lite/version@5.8.0':
-    resolution: {integrity: sha512-WYrUIAveES+EvGvGmpNtm+MY3I4tEyRQ3GXHPAKvrYcuXqN3fziM1DutLCFkzyiKi8W0jGI/Axz/JtT/hq/qzw==}
+  '@lerna-lite/version@5.9.0':
+    resolution: {integrity: sha512-6pMzjSbBcpQAoQ41RtIDasE5OG5ZGN5cN50wWEqssd+RVSA/rkS7x+97ACglnGIcjdNPI4hOdlDiyqzx9EkRxw==}
     engines: {node: ^22.17.0 || >=24.0.0}
 
   '@napi-rs/wasm-runtime@1.2.6':
@@ -4638,39 +4638,39 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@lerna-lite/cli@5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@5.5.0)':
+  '@lerna-lite/cli@5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@5.5.0)':
     dependencies:
-      '@lerna-lite/core': 5.8.0(@types/node@26.6.6)
-      '@lerna-lite/init': 5.8.0(@types/node@26.6.6)
+      '@lerna-lite/core': 5.9.0(@types/node@26.6.6)
+      '@lerna-lite/init': 5.9.0(@types/node@26.6.6)
       '@lerna-lite/npmlog': 5.4.1
       dotenv: 18.0.10
       import-local: 3.2.0
       yargs: 18.2.0
     optionalDependencies:
-      '@lerna-lite/list': 5.8.0(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@5.5.0)
-      '@lerna-lite/publish': 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)
-      '@lerna-lite/version': 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)
+      '@lerna-lite/list': 5.9.0(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@5.5.0)
+      '@lerna-lite/publish': 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)
+      '@lerna-lite/version': 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)
     transitivePeerDependencies:
       - '@types/node'
       - supports-color
 
-  '@lerna-lite/cli@5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@7.2.0)':
+  '@lerna-lite/cli@5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@7.2.0)':
     dependencies:
-      '@lerna-lite/core': 5.8.0(@types/node@26.6.6)
-      '@lerna-lite/init': 5.8.0(@types/node@26.6.6)
+      '@lerna-lite/core': 5.9.0(@types/node@26.6.6)
+      '@lerna-lite/init': 5.9.0(@types/node@26.6.6)
       '@lerna-lite/npmlog': 5.4.1
       dotenv: 18.0.10
       import-local: 3.2.0
       yargs: 18.2.0
     optionalDependencies:
-      '@lerna-lite/list': 5.8.0(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@7.2.0)
-      '@lerna-lite/publish': 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)
-      '@lerna-lite/version': 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)
+      '@lerna-lite/list': 5.9.0(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@7.2.0)
+      '@lerna-lite/publish': 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)
+      '@lerna-lite/version': 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)
     transitivePeerDependencies:
       - '@types/node'
       - supports-color
 
-  '@lerna-lite/core@5.8.0(@types/node@26.6.6)':
+  '@lerna-lite/core@5.9.0(@types/node@26.6.6)':
     dependencies:
       '@inquirer/expand': 5.2.0(@types/node@26.6.6)
       '@inquirer/input': 5.2.0(@types/node@26.6.6)
@@ -4690,18 +4690,18 @@ snapshots:
     transitivePeerDependencies:
       - '@types/node'
 
-  '@lerna-lite/init@5.8.0(@types/node@26.6.6)':
+  '@lerna-lite/init@5.9.0(@types/node@26.6.6)':
     dependencies:
-      '@lerna-lite/core': 5.8.0(@types/node@26.6.6)
+      '@lerna-lite/core': 5.9.0(@types/node@26.6.6)
       write-json-file: 7.0.0
     transitivePeerDependencies:
       - '@types/node'
 
-  '@lerna-lite/list@5.8.0(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@5.5.0)':
+  '@lerna-lite/list@5.9.0(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@5.5.0)':
     dependencies:
-      '@lerna-lite/cli': 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@5.5.0)
-      '@lerna-lite/core': 5.8.0(@types/node@26.6.6)
-      '@lerna-lite/listable': 5.8.0(@types/node@26.6.6)
+      '@lerna-lite/cli': 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@5.5.0)
+      '@lerna-lite/core': 5.9.0(@types/node@26.6.6)
+      '@lerna-lite/listable': 5.9.0(@types/node@26.6.6)
     transitivePeerDependencies:
       - '@lerna-lite/exec'
       - '@lerna-lite/publish'
@@ -4711,11 +4711,11 @@ snapshots:
       - '@types/node'
       - supports-color
 
-  '@lerna-lite/list@5.8.0(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@7.2.0)':
+  '@lerna-lite/list@5.9.0(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@7.2.0)':
     dependencies:
-      '@lerna-lite/cli': 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@7.2.0)
-      '@lerna-lite/core': 5.8.0(@types/node@26.6.6)
-      '@lerna-lite/listable': 5.8.0(@types/node@26.6.6)
+      '@lerna-lite/cli': 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@7.2.0)
+      '@lerna-lite/core': 5.9.0(@types/node@26.6.6)
+      '@lerna-lite/listable': 5.9.0(@types/node@26.6.6)
     transitivePeerDependencies:
       - '@lerna-lite/exec'
       - '@lerna-lite/publish'
@@ -4725,9 +4725,9 @@ snapshots:
       - '@types/node'
       - supports-color
 
-  '@lerna-lite/listable@5.8.0(@types/node@26.6.6)':
+  '@lerna-lite/listable@5.9.0(@types/node@26.6.6)':
     dependencies:
-      '@lerna-lite/core': 5.8.0(@types/node@26.6.6)
+      '@lerna-lite/core': 5.9.0(@types/node@26.6.6)
     transitivePeerDependencies:
       - '@types/node'
 
@@ -4736,12 +4736,12 @@ snapshots:
       fast-string-width: 3.0.2
       signal-exit: 4.1.0
 
-  '@lerna-lite/publish@5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)':
+  '@lerna-lite/publish@5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)':
     dependencies:
-      '@lerna-lite/cli': 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@5.5.0)
-      '@lerna-lite/core': 5.8.0(@types/node@26.6.6)
+      '@lerna-lite/cli': 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@5.5.0)
+      '@lerna-lite/core': 5.9.0(@types/node@26.6.6)
       '@lerna-lite/npmlog': 5.4.1
-      '@lerna-lite/version': 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)
+      '@lerna-lite/version': 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)
       '@npmcli/arborist': 9.9.3(supports-color@5.5.0)
       '@npmcli/package-json': 7.0.5
       ci-info: 4.5.0
@@ -4764,12 +4764,12 @@ snapshots:
       - conventional-commits-filter
       - supports-color
 
-  '@lerna-lite/publish@5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)':
+  '@lerna-lite/publish@5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)':
     dependencies:
-      '@lerna-lite/cli': 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@7.2.0)
-      '@lerna-lite/core': 5.8.0(@types/node@26.6.6)
+      '@lerna-lite/cli': 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@7.2.0)
+      '@lerna-lite/core': 5.9.0(@types/node@26.6.6)
       '@lerna-lite/npmlog': 5.4.1
-      '@lerna-lite/version': 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)
+      '@lerna-lite/version': 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)
       '@npmcli/arborist': 9.9.3(supports-color@7.2.0)
       '@npmcli/package-json': 7.0.5
       ci-info: 4.5.0
@@ -4792,12 +4792,12 @@ snapshots:
       - conventional-commits-filter
       - supports-color
 
-  '@lerna-lite/version@5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)':
+  '@lerna-lite/version@5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@5.5.0)':
     dependencies:
       '@conventional-changelog/git-client': 3.2.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)
       '@conventional-changelog/template': 1.4.1
-      '@lerna-lite/cli': 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@5.5.0)
-      '@lerna-lite/core': 5.8.0(@types/node@26.6.6)
+      '@lerna-lite/cli': 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@5.5.0)
+      '@lerna-lite/core': 5.9.0(@types/node@26.6.6)
       '@lerna-lite/npmlog': 5.4.1
       '@octokit/plugin-enterprise-rest': 6.0.1
       '@octokit/rest': 22.0.1
@@ -4822,12 +4822,12 @@ snapshots:
       - conventional-commits-filter
       - supports-color
 
-  '@lerna-lite/version@5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)':
+  '@lerna-lite/version@5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@types/node@26.6.6)(conventional-commits-filter@6.0.1)(supports-color@7.2.0)':
     dependencies:
       '@conventional-changelog/git-client': 3.2.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.4)
       '@conventional-changelog/template': 1.4.1
-      '@lerna-lite/cli': 5.8.0(@lerna-lite/list@5.8.0)(@lerna-lite/publish@5.8.0)(@lerna-lite/version@5.8.0)(@types/node@26.6.6)(supports-color@7.2.0)
-      '@lerna-lite/core': 5.8.0(@types/node@26.6.6)
+      '@lerna-lite/cli': 5.9.0(@lerna-lite/list@5.9.0)(@lerna-lite/publish@5.9.0)(@lerna-lite/version@5.9.0)(@types/node@26.6.6)(supports-color@7.2.0)
+      '@lerna-lite/core': 5.9.0(@types/node@26.6.6)
       '@lerna-lite/npmlog': 5.4.1
       '@octokit/plugin-enterprise-rest': 6.0.1
       '@octokit/rest': 22.0.1
