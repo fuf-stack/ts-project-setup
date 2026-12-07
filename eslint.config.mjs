@@ -29,6 +29,13 @@ export default [
   // only a devDependency of eslint-config-fuf, so set it explicitly
   { settings: { react: { version: reactVersion } } },
 
+  // vitest-config is compiled with plain tsc and its dist is loaded by Node ESM,
+  // so relative imports need explicit .js extensions
+  {
+    files: ['packages/vitest-config/src/**'],
+    rules: { 'import-x/extensions': ['error', 'ignorePackages'] },
+  },
+
   // Fixtures in eslint-config-fuf: do not remove unused eslint-disable comments
   {
     files: ['packages/eslint-config-fuf/test/fixtures/**'],
