@@ -15,7 +15,7 @@ permissions: {}
 
 jobs:
   release-please:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     permissions:
       contents: write
       pull-requests: write
@@ -28,7 +28,7 @@ jobs:
           token: ${{ secrets.RELEASE_PLEASE_GITHUB_TOKEN }}
 
   build-test:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs: release-please
     if: needs.release-please.outputs.releases_created == 'true'
     permissions:
@@ -53,7 +53,7 @@ jobs:
           retention-days: 1
 
   publish:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs: [release-please, build-test]
     if: needs.release-please.outputs.releases_created == 'true'
     permissions:
@@ -88,7 +88,7 @@ jobs:
   # update other conflicting prs after package merge
   # see: https://github.com/googleapis/release-please/issues/1870#issuecomment-1748390833
   check-conflicting-prs:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     permissions:
       pull-requests: write
       repository-projects: read # needed for 'gh pr edit' https://github.com/cli/cli/issues/6274
@@ -133,7 +133,7 @@ jobs:
           fi
 
   release-please-rebase:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     permissions:
       contents: write
       pull-requests: write
