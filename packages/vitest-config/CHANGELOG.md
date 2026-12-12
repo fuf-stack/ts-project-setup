@@ -1,5 +1,18 @@
 # Changelog
 
+## [6.2.0](https://github.com/fuf-stack/ts-project-setup/compare/vitest-config-v6.1.0...vitest-config-v6.2.0) (2026-12-12)
+
+
+### Features
+
+* **eslint-config-fuf:** require blank lines around vitest test, describe and hook blocks ([7a45371](https://github.com/fuf-stack/ts-project-setup/commit/7a453713eae5f5a3944023beb7b2ab23ac49081e))
+
+
+### Bug Fixes
+
+* **vitest-config:** update vitest monorepo to v5.1.1 ([#1598](https://github.com/fuf-stack/ts-project-setup/issues/1598)) ([98f40d6](https://github.com/fuf-stack/ts-project-setup/commit/98f40d615c449862973e8fde2b6ae5019471a452))
+* **vitest-config:** update vitest monorepo to v5.1.2 ([#1617](https://github.com/fuf-stack/ts-project-setup/issues/1617)) ([c111dc8](https://github.com/fuf-stack/ts-project-setup/commit/c111dc88f277abecead1d85eaf45fbbe5c9953a0))
+
 ## [6.1.0](https://github.com/fuf-stack/ts-project-setup/compare/vitest-config-v6.0.0...vitest-config-v6.1.0) (2026-11-19)
 
 
