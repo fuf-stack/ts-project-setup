@@ -3,7 +3,7 @@
 import { createRequire } from 'node:module';
 import path from 'node:path';
 
-import { includeIgnoreFile } from '@eslint/compat';
+import { includeIgnoreFile } from 'eslint/config';
 
 import jsdocStrict from '@fuf-stack/eslint-config-fuf/jsdoc-strict';
 import react from '@fuf-stack/eslint-config-fuf/react';

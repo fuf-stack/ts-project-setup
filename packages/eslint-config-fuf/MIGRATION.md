@@ -1,6 +1,12 @@
-# Migration to @fuf-stack/eslint-config-fuf v1.0.0 (ESLint 9 Flat Config)
+# Migration to @fuf-stack/eslint-config-fuf v2 (ESLint 10)
 
-This guide explains how to migrate a project to `@fuf-stack/eslint-config-fuf` v1.0.0. This is a breaking release that switches from legacy `.eslintrc*` (ESLint 8) to ESLint 9 flat config.
+For an existing flat config, keep the preset and ignore paths in place.
+Replace the deprecated `includeIgnoreFile` import from `@eslint/compat` with
+the one from `eslint/config`. Keep `@eslint/compat` if you use other helpers
+such as `fixupPluginRules`. The [pnpm workspace setup](README.md#install)
+exposes the preset's ESLint without a separate version pin.
+
+If you still use `.eslintrc*`, follow the full migration below.
 
 References:
 
@@ -9,14 +15,14 @@ References:
 
 ## 1) Create `eslint.config.mjs`
 
-Pick the preset you need. We recommend reusing your `.gitignore` via `@eslint/compat`:
+Pick the preset you need. We recommend reusing your `.gitignore` via `eslint/config`:
 
 - Base (Node/JS/TS)
 
 ```js
 import path from 'node:path';
 
-import { includeIgnoreFile } from '@eslint/compat';
+import { includeIgnoreFile } from 'eslint/config';
 
 import base from '@fuf-stack/eslint-config-fuf/base';
 
@@ -30,7 +36,7 @@ export default [includeIgnoreFile(gitignorePath), ...base];
 ```js
 import path from 'node:path';
 
-import { includeIgnoreFile } from '@eslint/compat';
+import { includeIgnoreFile } from 'eslint/config';
 
 import react from '@fuf-stack/eslint-config-fuf/react';
 
@@ -44,7 +50,7 @@ export default [includeIgnoreFile(gitignorePath), ...react];
 ```js
 import path from 'node:path';
 
-import { includeIgnoreFile } from '@eslint/compat';
+import { includeIgnoreFile } from 'eslint/config';
 
 import react from '@fuf-stack/eslint-config-fuf/react';
 import vitest from '@fuf-stack/eslint-config-fuf/vitest';
@@ -89,12 +95,12 @@ Example include list (root `tsconfig.json`):
 
 ## 4) Ignoring files
 
-`.eslintignore` is not used by flat config. Prefer reusing your `.gitignore` via `@eslint/compat`:
+`.eslintignore` is not used by flat config. Prefer reusing your `.gitignore` via `eslint/config`:
 
 ```js
 import path from 'node:path';
 
-import { includeIgnoreFile } from '@eslint/compat';
+import { includeIgnoreFile } from 'eslint/config';
 
 const gitignorePath = path.resolve('.', '.gitignore');
 

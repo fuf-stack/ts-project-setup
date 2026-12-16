@@ -24,21 +24,32 @@ npm i -D @fuf-stack/eslint-config-fuf
 yarn add -D @fuf-stack/eslint-config-fuf
 ```
 
-This package bundles the required peer tooling (eslint, prettier, plugins) so you do not need to install them separately.
+The preset supplies ESLint, Prettier and their plugins. In a pnpm workspace,
+make these tools visible to the root config with the following entries in
+`pnpm-workspace.yaml`. Keep any existing patterns.
 
-Migrating to v1.0.0 (ESLint 9 flat config)? See MIGRATION.md in this package.
+```yaml
+publicHoistPattern:
+  - '*eslint*'
+  - '*prettier*'
+```
+
+The examples use the preset's ESLint. Check the export from the config directory
+with `node --input-type=module -e "import { includeIgnoreFile } from 'eslint/config'"`.
+
+For older configurations, see the [migration guide](MIGRATION.md).
 
 ## Usage
 
 Create an ESLint config that extends one of the provided entry points.
 
-### Base (Node/JS/TS) — Flat config (ESLint 9)
+### Base (Node/JS/TS) — Flat config (ESLint 10)
 
 ```js
 // eslint.config.mjs
 import path from 'node:path';
 
-import { includeIgnoreFile } from '@eslint/compat';
+import { includeIgnoreFile } from 'eslint/config';
 
 import base from '@fuf-stack/eslint-config-fuf/base';
 
@@ -47,13 +58,13 @@ const gitignorePath = path.resolve('.', '.gitignore');
 export default [includeIgnoreFile(gitignorePath), ...base];
 ```
 
-### React (JS/TS + React + Storybook overrides) — Flat config (ESLint 9)
+### React (JS/TS + React + Storybook overrides) — Flat config (ESLint 10)
 
 ```js
 // eslint.config.mjs
 import path from 'node:path';
 
-import { includeIgnoreFile } from '@eslint/compat';
+import { includeIgnoreFile } from 'eslint/config';
 
 import react from '@fuf-stack/eslint-config-fuf/react';
 
@@ -70,7 +81,7 @@ If you want Vitest rules for test files, add the vitest config after your base/r
 // eslint.config.mjs
 import path from 'node:path';
 
-import { includeIgnoreFile } from '@eslint/compat';
+import { includeIgnoreFile } from 'eslint/config';
 
 import react from '@fuf-stack/eslint-config-fuf/react';
 import vitest from '@fuf-stack/eslint-config-fuf/vitest';
