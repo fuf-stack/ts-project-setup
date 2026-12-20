@@ -1,0 +1,27 @@
+[
+  {
+    "line": 7,
+    "message": "Expected blank line before this statement.",
+    "ruleId": "@stylistic/padding-line-between-statements",
+  },
+  {
+    "line": 15,
+    "message": "Expected blank line before this statement.",
+    "ruleId": "@stylistic/padding-line-between-statements",
+  },
+  {
+    "line": 20,
+    "message": "Expected blank line before this statement.",
+    "ruleId": "@stylistic/padding-line-between-statements",
+  },
+  {
+    "line": 35,
+    "message": "expect blank line before this statement",
+    "ruleId": "vitest/padding-around-test-blocks",
+  },
+  {
+    "line": 39,
+    "message": "expect blank line before this statement",
+    "ruleId": "vitest/padding-around-describe-blocks",
+  },
+]

@@ -12,6 +12,7 @@ import {
 type EslintConfig =
   | 'base.config.mjs'
   | 'react.config.mjs'
+  | 'structure.config.mjs'
   | 'vitest.config.mjs'
   | 'jsdoc-strict.config.mjs'
   | 'jsdoc-strict-react.config.mjs';

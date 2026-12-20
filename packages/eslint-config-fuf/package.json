@@ -32,6 +32,7 @@
     "./jsdoc-strict": "./jsdoc-strict.mjs",
     "./prettier": "./prettier.mjs",
     "./react": "./react.mjs",
+    "./structure": "./structure.mjs",
     "./vitest": "./vitest.mjs"
   },
   "files": [
