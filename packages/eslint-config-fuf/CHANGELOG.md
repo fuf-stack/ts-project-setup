@@ -3,6 +3,38 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.3.0](https://github.com/fuf-stack/ts-project-setup/compare/eslint-config-fuf-v2.2.0...eslint-config-fuf-v2.3.0) (2026-12-20)
+
+
+### Features
+
+* **eslint-config-fuf:** add an opt-in structure and spacing preset ([004c8c7](https://github.com/fuf-stack/ts-project-setup/commit/004c8c7632197c8c0457e3c0ac71c301297e3a3d))
+* **eslint-config-fuf:** add an opt-in structure and spacing preset ([150fd21](https://github.com/fuf-stack/ts-project-setup/commit/150fd216720fd25c32d7a5778f626a5f729f9d4a))
+
+
+### Bug Fixes
+
+* **eslint-config-fuf:** check nested source paths and default export spacing ([6eb31d1](https://github.com/fuf-stack/ts-project-setup/commit/6eb31d1ce8d64ccb58d83ab10da2bd17fcae542e))
+* **eslint-config-fuf:** recognize both separators in virtual source paths ([4acdb44](https://github.com/fuf-stack/ts-project-setup/commit/4acdb44f26586d4456023d36040ed16bf3f44714))
+* **eslint-config-fuf:** update dependency eslint to v10.16.0 ([#1623](https://github.com/fuf-stack/ts-project-setup/issues/1623)) ([f700766](https://github.com/fuf-stack/ts-project-setup/commit/f7007667d8582c14b46c248dae1d085d289332aa))
+* **eslint-config-fuf:** update dependency eslint-config-prettier to v10.1.9 ([#1621](https://github.com/fuf-stack/ts-project-setup/issues/1621)) ([8502806](https://github.com/fuf-stack/ts-project-setup/commit/8502806069d882d5314dc44e502bead9f8a017fd))
+* **eslint-config-fuf:** update dependency eslint-plugin-jsdoc to v65.5.3 ([#1605](https://github.com/fuf-stack/ts-project-setup/issues/1605)) ([8732aed](https://github.com/fuf-stack/ts-project-setup/commit/8732aed4ba980bfee1b4b26318eddb29059b479f))
+* **eslint-config-fuf:** update dependency eslint-plugin-jsdoc to v65.5.4 ([#1607](https://github.com/fuf-stack/ts-project-setup/issues/1607)) ([ee1daa6](https://github.com/fuf-stack/ts-project-setup/commit/ee1daa689003cb2d47b5a4964da0eeba5e6be79a))
+* **eslint-config-fuf:** update dependency eslint-plugin-jsdoc to v65.5.5 ([#1613](https://github.com/fuf-stack/ts-project-setup/issues/1613)) ([2c3af7a](https://github.com/fuf-stack/ts-project-setup/commit/2c3af7aad4fa51d00cb1ba1e43369bf43951e368))
+* **eslint-config-fuf:** update dependency eslint-plugin-jsdoc to v65.5.6 ([#1619](https://github.com/fuf-stack/ts-project-setup/issues/1619)) ([191891e](https://github.com/fuf-stack/ts-project-setup/commit/191891e62273ad3b8afc0ea721bec86bfaa7a44f))
+* **eslint-config-fuf:** update dependency eslint-plugin-jsdoc to v65.5.7 ([#1622](https://github.com/fuf-stack/ts-project-setup/issues/1622)) ([511edf7](https://github.com/fuf-stack/ts-project-setup/commit/511edf7e24fa42ff7eaff123eefd5a2bc4a077dd))
+* **eslint-config-fuf:** update dependency eslint-plugin-jsdoc to v65.6.0 ([#1625](https://github.com/fuf-stack/ts-project-setup/issues/1625)) ([069374f](https://github.com/fuf-stack/ts-project-setup/commit/069374fa283591049db34d67e88d929d45616540))
+* **eslint-config-fuf:** update dependency eslint-plugin-jsdoc to v65.6.1 ([#1627](https://github.com/fuf-stack/ts-project-setup/issues/1627)) ([c68eb84](https://github.com/fuf-stack/ts-project-setup/commit/c68eb848867f2d53928360fdef31ccaaee07c17b))
+* **eslint-config-fuf:** update dependency eslint-plugin-jsdoc to v65.6.2 ([#1631](https://github.com/fuf-stack/ts-project-setup/issues/1631)) ([8d9b5d7](https://github.com/fuf-stack/ts-project-setup/commit/8d9b5d7120e516e62cd6ee9d6d96c5010978a8b3))
+* **eslint-config-fuf:** update dependency eslint-plugin-jsdoc to v65.6.3 ([#1633](https://github.com/fuf-stack/ts-project-setup/issues/1633)) ([0899cd2](https://github.com/fuf-stack/ts-project-setup/commit/0899cd279f1233c9b06a1292580ec51eb196e546))
+* **eslint-config-fuf:** update dependency eslint-plugin-jsdoc to v65.7.0 ([#1640](https://github.com/fuf-stack/ts-project-setup/issues/1640)) ([ff402c3](https://github.com/fuf-stack/ts-project-setup/commit/ff402c32b311a1d69250cdcf1f0ef43347fd748b))
+* **eslint-config-fuf:** update dependency eslint-plugin-jsdoc to v65.7.1 ([#1642](https://github.com/fuf-stack/ts-project-setup/issues/1642)) ([357b858](https://github.com/fuf-stack/ts-project-setup/commit/357b858e659fa55b40b9b34009b5bc863856ac19))
+* **eslint-config-fuf:** update dependency eslint-plugin-jsdoc to v65.7.2 ([#1645](https://github.com/fuf-stack/ts-project-setup/issues/1645)) ([d853e41](https://github.com/fuf-stack/ts-project-setup/commit/d853e4172ecde2dbd9ed337b93dcdb69b4601a3e))
+* **eslint-config-fuf:** update dependency eslint-plugin-jsdoc to v65.7.3 ([#1648](https://github.com/fuf-stack/ts-project-setup/issues/1648)) ([aa2f100](https://github.com/fuf-stack/ts-project-setup/commit/aa2f10027506b16904bbb9c9070662ad838ecc3c))
+* **eslint-config-fuf:** update dependency eslint-plugin-storybook to v10.6.10 ([#1634](https://github.com/fuf-stack/ts-project-setup/issues/1634)) ([539264b](https://github.com/fuf-stack/ts-project-setup/commit/539264b8f1cd48f523ee005f9776a0c58656e224))
+* **eslint-config-fuf:** update dependency eslint-plugin-storybook to v10.6.9 ([#1614](https://github.com/fuf-stack/ts-project-setup/issues/1614)) ([b5004c9](https://github.com/fuf-stack/ts-project-setup/commit/b5004c93d5d3b5fa06a4ec85d7f0eed4d4dc5435))
+* **eslint-config-fuf:** update dependency prettier to v3.10.2 ([#1639](https://github.com/fuf-stack/ts-project-setup/issues/1639)) ([483bfd9](https://github.com/fuf-stack/ts-project-setup/commit/483bfd962133e2bdf33f685a4f50f21a498d92f0))
+
 ## [2.2.0](https://github.com/fuf-stack/ts-project-setup/compare/eslint-config-fuf-v2.1.2...eslint-config-fuf-v2.2.0) (2026-12-07)
 
 
