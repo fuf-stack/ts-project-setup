@@ -93,6 +93,43 @@ Example root `tsconfig.json` additions:
 }
 ```
 
+### Opt-in structure and spacing
+
+Append `structure` after `base` or `react`, which supplies the parser,
+`import-x` and `@stylistic`. Place it after `vitest` when using both so
+test spacing is an error. Strict interface documentation stays opt-in.
+
+```js
+import base from '@fuf-stack/eslint-config-fuf/base';
+import structure from '@fuf-stack/eslint-config-fuf/structure';
+import vitest from '@fuf-stack/eslint-config-fuf/vitest';
+
+export default [
+  ...base,
+  ...vitest,
+  ...structure,
+  // Keep file-based route names while retaining spacing and cycle checks.
+  { files: ['src/routes/**'], rules: { 'fuf/source-name': 'off' } },
+];
+```
+
+- Under `src/`, use PascalCase for `.tsx`, camelCase for `.ts`, `.mts`
+  and `.cts`, and either for folders. Names start with an ASCII letter
+  and contain only letters and digits. Only `src/main.tsx` and
+  `src/router.tsx` get lowercase entry point exceptions.
+- Declaration files use the stem before `.d`. Tests with `.test`, `.spec`
+  or a preceding `.smoke` use either case because their JSX needs can
+  differ from the source. The rule checks spelling only. Review whether
+  the name matches the export and whether the test is colocated.
+- The naming check skips `*.config.*`, `scripts/` and `__generated__/`.
+  It never renames files. Use a later override for other tool-owned paths.
+- For JS and TS, `import-x/no-cycle` reports resolvable import cycles.
+  Separate adjacent interfaces, functions and direct arrow constants
+  with a blank line. Plain constants, including related calculations and
+  state hooks, keep their grouping. Review independent value blocks by hand.
+- In test and spec files, separate sibling tests, suites and lifecycle hooks.
+  Padding fixes are available with ESLint’s `--fix`.
+
 ## What’s inside
 
 - `base` composes: Airbnb base via `eslint-config-airbnb-extended` + Fröhlich ∧ Frei base/ts rules ([docs](https://github.com/NishargShah/eslint-config-airbnb-extended))
