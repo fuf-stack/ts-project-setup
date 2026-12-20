@@ -91,13 +91,16 @@ it.each([
   ['scripts/src/build-index.ts', []],
   ['test/render-app.tsx', []],
   ['src/cache-key.ts', ['file']],
+  ['src\\cache-key.ts', ['file']],
+  ['src/ui-kit\\bad-name.ts', ['folder', 'file']],
   ['src/CacheKey.ts', ['file']],
   ['src/bad-name.spec.tsx', ['file']],
   ['src/progressBar.tsx', ['file']],
   ['src/ui-kit/buttons/Save.tsx', ['folder']],
   ['src/ui_kit/bad-name.mts', ['folder', 'file']],
 ] as const)('checks the source path %s', async (filePath, expected) => {
-  const { plugins, rules } = await configFor(filePath);
+  // Select the config with a portable glob path, then pass the virtual filename unchanged.
+  const { plugins, rules } = await configFor(filePath.replaceAll('\\', '/'));
   const rule = 'fuf/source-name';
   const messages = rules[rule]
     ? new Linter().verify(
