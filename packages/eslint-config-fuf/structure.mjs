@@ -16,6 +16,14 @@ const declarations = [
   },
   {
     selector:
+      'ExportDefaultDeclaration[declaration.type="TSInterfaceDeclaration"]',
+  },
+  {
+    selector:
+      'ExportDefaultDeclaration[declaration.type="FunctionDeclaration"]',
+  },
+  {
+    selector:
       'VariableDeclaration[kind="const"][declarations.0.init.type="ArrowFunctionExpression"]',
   },
   {

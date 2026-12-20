@@ -1,4 +1,4 @@
-import { sep } from 'node:path';
+import { isAbsolute, relative, sep } from 'node:path';
 
 const eitherCase = /^[a-zA-Z][a-zA-Z0-9]*$/u;
 const camelCase = /^[a-z][a-zA-Z0-9]*$/u;
@@ -28,9 +28,13 @@ export default {
   create(context) {
     return {
       Program(node) {
-        const parts = context.filename.split(sep);
+        // Ignore any src directory above the project, but keep nested ones.
+        const path = isAbsolute(context.filename)
+          ? relative(context.cwd, context.filename)
+          : context.filename;
+        const parts = path.split(sep);
         const file = parts.pop();
-        const root = parts.lastIndexOf('src');
+        const root = parts.indexOf('src');
         if (root < 0) {
           return;
         }

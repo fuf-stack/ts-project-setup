@@ -6,7 +6,12 @@ import { fileURLToPath } from 'node:url';
 import { ESLint, Linter } from 'eslint';
 import { format, resolveConfig } from 'prettier';
 
-import { lintFixture } from './helper';
+import {
+  errorMessages,
+  errorSnapshotPath,
+  lintFixture,
+  snapshotPath,
+} from './helper';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const config = 'structure.config.mjs';
@@ -26,17 +31,13 @@ it('separates declarations and tests while preserving related constants', async 
   const fixture = 'structure.test.ts';
   const filePath = join(here, 'fixtures', fixture);
   const { fixedContent, results } = await lintFixture(fixture, config);
-  expect(
-    results[0].messages.map(({ ruleId, severity }) => [ruleId, severity]),
-  ).toEqual([
-    ['@stylistic/padding-line-between-statements', 2],
-    ['@stylistic/padding-line-between-statements', 2],
-    ['@stylistic/padding-line-between-statements', 2],
-    ['vitest/padding-around-test-blocks', 2],
-    ['vitest/padding-around-describe-blocks', 2],
-  ]);
-  expect(fixedContent).toContain('useState(0);\n  const [end]');
-  expect(fixedContent).toContain('end - start;\n  const center');
+  await expect(fixedContent).toMatchFileSnapshot(snapshotPath(fixture));
+  await expect(errorMessages(results)).toMatchFileSnapshot(
+    errorSnapshotPath(fixture),
+  );
+  expect(results[0].messages.every(({ severity }) => severity === 2)).toBe(
+    true,
+  );
   const formatted = await format(fixedContent, {
     ...(await resolveConfig(filePath)),
     filepath: filePath,
@@ -44,6 +45,23 @@ it('separates declarations and tests while preserving related constants', async 
   expect(formatted).toBe(fixedContent);
   const [again] = await eslint.lintText(formatted, { filePath });
   expect(again.messages).toEqual([]);
+});
+
+it.each([
+  'export default function render() { return 1; }',
+  'export default interface Size { width: number; }',
+])('requires spacing before %s', async (declaration) => {
+  const [result] = await eslint.lintText(
+    `export function first() { return 1; }\n${declaration}\n`,
+    { filePath: join(here, 'fixtures/structure.test.ts') },
+  );
+  expect(result.messages).toContainEqual(
+    expect.objectContaining({
+      line: 2,
+      ruleId: '@stylistic/padding-line-between-statements',
+      severity: 2,
+    }),
+  );
 });
 
 it('keeps strict documentation, cycle detection and hook padding enabled', async () => {
@@ -61,6 +79,7 @@ it.each([
   ['src/env.d.ts', []],
   ['src/main.tsx', []],
   ['src/router.tsx', []],
+  ['src/bad-name/src/main.tsx', ['folder', 'file']],
   ['src/widgets/main.tsx', ['file']],
   ['src/widgets/router.tsx', ['file']],
   ['kebab-package/src/cacheKey.ts', []],
