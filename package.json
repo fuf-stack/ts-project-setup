@@ -18,7 +18,7 @@
     "@lerna-lite/list": "5.9.1",
     "@lerna-lite/publish": "5.9.1",
     "@lerna-lite/version": "5.9.1",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "ts-node": "10.9.2",
     "typescript": "6.0.3"
   },
