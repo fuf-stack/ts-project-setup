@@ -3,6 +3,24 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.0.27](https://github.com/fuf-stack/ts-project-setup/compare/project-cli-tools-v1.0.26...project-cli-tools-v1.0.27) (2026-12-26)
+
+
+### Bug Fixes
+
+* **project-cli-tools:** update commitlint monorepo to v21.3.0 ([#1626](https://github.com/fuf-stack/ts-project-setup/issues/1626)) ([ecb6797](https://github.com/fuf-stack/ts-project-setup/commit/ecb67970776fe3b3bb95bfb736b03e2062b365b2))
+* **project-cli-tools:** update dependency lint-staged to v17.6.1 ([#1590](https://github.com/fuf-stack/ts-project-setup/issues/1590)) ([4db8cec](https://github.com/fuf-stack/ts-project-setup/commit/4db8cec4fb9526163924d70bb899fdfe50919d9e))
+* **project-cli-tools:** update dependency lint-staged to v17.6.2 ([#1602](https://github.com/fuf-stack/ts-project-setup/issues/1602)) ([5040fc7](https://github.com/fuf-stack/ts-project-setup/commit/5040fc7f14ed43c75decf660486b490acce48759))
+* **project-cli-tools:** update dependency lint-staged to v17.6.3 ([#1624](https://github.com/fuf-stack/ts-project-setup/issues/1624)) ([003bc9e](https://github.com/fuf-stack/ts-project-setup/commit/003bc9e8df93b2c5d164ffaa4097574dbc67a02a))
+* **project-cli-tools:** update dependency lint-staged to v17.7.0 ([#1649](https://github.com/fuf-stack/ts-project-setup/issues/1649)) ([01cd4fa](https://github.com/fuf-stack/ts-project-setup/commit/01cd4faca9c1babba84823a31f010acda1079a9a))
+* **project-cli-tools:** update dependency turbo to v2.11.11 ([#1583](https://github.com/fuf-stack/ts-project-setup/issues/1583)) ([b1c2722](https://github.com/fuf-stack/ts-project-setup/commit/b1c272259fe244e010d3a8b1f287ae89f5994d11))
+* **project-cli-tools:** update dependency turbo to v2.11.13 ([#1597](https://github.com/fuf-stack/ts-project-setup/issues/1597)) ([f02bf1c](https://github.com/fuf-stack/ts-project-setup/commit/f02bf1c0b03a3c9b2c64831aaff7d4912f7d164f))
+* **project-cli-tools:** update dependency turbo to v2.11.14 ([#1647](https://github.com/fuf-stack/ts-project-setup/issues/1647)) ([acd6ea2](https://github.com/fuf-stack/ts-project-setup/commit/acd6ea2c0bcbc7aab5a64f60c7fdc634e10a8ae7))
+* **project-cli-tools:** update lerna-lite monorepo to v5.7.0 ([#1563](https://github.com/fuf-stack/ts-project-setup/issues/1563)) ([e39a3d1](https://github.com/fuf-stack/ts-project-setup/commit/e39a3d196ab92b2c0a265402129f354590c35fac))
+* **project-cli-tools:** update lerna-lite monorepo to v5.8.0 ([#1572](https://github.com/fuf-stack/ts-project-setup/issues/1572)) ([1e62266](https://github.com/fuf-stack/ts-project-setup/commit/1e622666484f7b4f47839b3a35ce550a7d1d5de5))
+* **project-cli-tools:** update lerna-lite monorepo to v5.9.0 ([#1595](https://github.com/fuf-stack/ts-project-setup/issues/1595)) ([ee23a08](https://github.com/fuf-stack/ts-project-setup/commit/ee23a08b2b507c1237f02a696e39e0c55701ec0b))
+* **project-cli-tools:** update lerna-lite monorepo to v5.9.1 ([#1643](https://github.com/fuf-stack/ts-project-setup/issues/1643)) ([9e4033a](https://github.com/fuf-stack/ts-project-setup/commit/9e4033a208f95ea5bb146637f6df82d7e37897d1))
+
 ## [1.0.26](https://github.com/fuf-stack/ts-project-setup/compare/project-cli-tools-v1.0.25...project-cli-tools-v1.0.26) (2026-11-12)
 
 
