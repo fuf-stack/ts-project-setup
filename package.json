@@ -20,7 +20,7 @@
     "@lerna-lite/version": "5.9.2",
     "@types/node": "26.6.12",
     "ts-node": "10.9.2",
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   },
   "commitlint": {
     "extends": [
